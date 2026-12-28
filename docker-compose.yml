@@ -1,0 +1,17 @@
+services:
+  zreader:
+    build: .
+    container_name: zreader
+    restart: unless-stopped
+    ports:
+      # Published on localhost only by default — the app is unauthenticated by design.
+      # Set ZREADER_BIND=0.0.0.0 to expose it, or put your own reverse proxy /
+      # tunnel / VPN in front. How you host it is up to you.
+      - "${ZREADER_BIND:-127.0.0.1}:4000:4000"
+    environment:
+      PORT: 4000
+    volumes:
+      - zreader-data:/app/data
+
+volumes:
+  zreader-data:

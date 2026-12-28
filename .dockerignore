@@ -1,0 +1,21 @@
+node_modules/
+dist/
+data/
+.git/
+*.log
+.DS_Store
+client/dist/
+
+# never bake credentials or local-only files into the image
+.env
+.env.*
+!.env.example
+.coder/
+.opencode/
+AGENTS.md
+AI_*.md
+*_PLAN*.md
+ROADMAP.md
+REPORTS/
+.deployed-commit
+android/
