@@ -1,0 +1,22 @@
+node_modules/
+dist/
+data/
+*.log
+.DS_Store
+android/.gradle/
+android/build/
+android/app/build/
+android/capacitor-cordova-android-plugins/build/
+android/local.properties
+android/app/src/main/assets/public/
+
+# deploy marker — local state only
+.deployed-commit
+
+# stray npm artifact — the repo is pnpm-only
+package-lock.json
+
+# credentials — never commit (the app keeps its own key in data/zreader.db)
+.env
+
+.coder/
